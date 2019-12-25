@@ -1,3 +1,0 @@
-_Some other notes about cheat mode. This half-enables some of the developer mode menu options at the main menu. You will see new buttons at the bottom and a new menu option called 'Internal'. At this time, these options do not work properly and instead just cause the game to die in a never-ending load screen._
-
-_In-game, the cheat menu has several unused/dead menu entries as well that can cause the game to get stuck, break your current quest, crash or otherwise have other unwanted side effects. It is super important to not use cheat mode on a game save you care about until you understand what you are doing! It is also a good idea to backup your saves before messing with things._
